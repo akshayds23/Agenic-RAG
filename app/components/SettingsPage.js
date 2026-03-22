@@ -101,4 +101,3 @@ export default function SettingsPage({ settings, onChange }) {
     </>
   );
 }
-
