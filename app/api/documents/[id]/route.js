@@ -14,3 +14,4 @@ export async function DELETE(_req, { params }) {
   }
   return Response.json({ status: "ok" });
 }
+
