@@ -205,3 +205,4 @@ export default function ChatPage({ sessionId, onEngagementUpdate, settings }) {
     </div>
   );
 }
+
