@@ -83,3 +83,4 @@ export async function getHealth() {
   if (!res.ok) throw new Error('Health check failed');
   return res.json();
 }
+
