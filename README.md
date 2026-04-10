@@ -41,3 +41,4 @@ Deploy the repo root as a Next.js app, add the env vars above, then open Setting
 
 - Uploads are public by default in Vercel Blob.
 - Session memory expires after ~1 hour.
+
