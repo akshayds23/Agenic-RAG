@@ -46,4 +46,3 @@ export async function embedTextsGemini(texts, apiKey, model) {
 
   return allEmbeddings;
 }
-
