@@ -45,3 +45,4 @@ export async function deleteDocumentById(docId) {
 
   return { status: "ok" };
 }
+
